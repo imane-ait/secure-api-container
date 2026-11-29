@@ -1,0 +1,27 @@
+# Git et éditeur
+.git
+.gitignore
+.vscode/
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tests et artefacts
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+
+# Fichiers d'infra et docs
+Dockerfile
+docker-compose.yml
+README.md
+docs/
